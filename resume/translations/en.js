@@ -1,7 +1,7 @@
 const EN = {
   name: "Heitor Albuquerque de Oliveira",
   links: [
-    { label: "albuquerquedeoliveiraheitor@gmail.com", url: "mailto:albuquerquedeoliveiraheitor@gmail.com" },
+    { label: "heitoroliveiradev@gmail.com", url: "mailto:heitoroliveiradev@gmail.com" },
     {
       label: "linkedin.com/in/heitoralbuoliveira/",
       url: "https://www.linkedin.com/in/heitoralbuoliveira/",
